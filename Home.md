@@ -4,4 +4,9 @@ Happlication is een webbased app die het bestelproces voor zowel gasten als mede
 
 Naast dat het gemakkelijker moet worden voor het personeel op de werkvloer, moet het ook een uitkomst bieden voor het ophalen van statistieken. Op de "kantoor"module zijn O.A het voorraadbeheer, verkochten producten en gelogde handelingen inzien. Gelogde handelingen wil zeggen dat wanneer een medewerker iets binnen de applicatie doet, zoals het afvinken van een bestelling, deze actie wordt opgeslagen. Deze statistieken kunnen opgevraagd worden om een overzicht te creëren van wat er gebeurt tijdens een dienst. Daarnaast moet dit het gemakkelijker maken om fouten op te sporen.
 
+# Organisatorische context
+
+Met behulp van meer dan 500 professionals zorgt Info Support ervoor dat ze onderscheidend en concurrerend blijven. Tevens zorgen ze ervoor dat ze snel en betrouwbaar kunnen inspelen op nieuwe ontwikkelingen. De digitale transformatie vraagt om specialistische expertise. Als IT-partner op het gebied van software, artificial intelligence (kunstmatige intelligentie), cloud en managet services en IT-trainingen helpt Info Support organisaties erop vooruit. Info Support is de specialist in het ontwikkelen van hoogwaardige softwareoplossingen. Met een agile mentaliteit en software vakmanschap worden klanten in de sectoren agrifood, retail, energie, finance, mobiliteit, pensioen en zorg er goed op vooruit geholpen. Daarnaast is Info Support een standvastige gelover in de kracht van community en draagt het actief bij aan diverse open source-initiatieven. Met behulp van de ‘horeca zelf-service applicatie’ wil Info Support zijn intreden doen in de horeca sector. 
+
+
  
