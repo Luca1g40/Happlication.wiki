@@ -19,6 +19,7 @@ MVP een wordt aan het einde van sprint drie, begin sprint vier opgeleverd. In de
 
 De planning van deze sprint is als volgt. <br>
 ![Planning MVP een](https://user-images.githubusercontent.com/74402871/192469467-cdb62cce-65ae-4f8c-857d-44dabbc5b422.png) <br>
+[Planning](https://github.com/users/Luca1g40/projects/4)
 
 * [Bestelling ontvangen](https://github.com/Luca1g40/Happlication/issues/27)
 * [Staff om hulp vragen](https://github.com/Luca1g40/Happlication/issues/25)
