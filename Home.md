@@ -23,5 +23,5 @@ De planning van deze sprint is als volgt. <br>
 * [Bestelling ontvangen](https://github.com/Luca1g40/Happlication/issues/27)
 * [Staff om hulp vragen](https://github.com/Luca1g40/Happlication/issues/25)
 * [Bestelling claimen](https://github.com/Luca1g40/Happlication/issues/22)
-* [Bestelling versturen(https://github.com/Luca1g40/Happlication/issues/20)
+* [Bestelling versturen](https://github.com/Luca1g40/Happlication/issues/20)
 * [Bestelling plaatsen](https://github.com/Luca1g40/Happlication/issues/16)
