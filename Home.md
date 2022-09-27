@@ -18,4 +18,10 @@ De ‘horeca zelf-service applicatie’ is een project dat voor Info Support B.V
 MVP een wordt aan het einde van sprint die, begin sprint vier opgeleverd. In deze MVP is het mogelijk om via de front-end een bestelling te plaatsen die vervolgens op de juiste module (bar of keuken) zichtbaar is. Deze bestelling kan dan geclaimed worden door personeel uit de keuken en volledig worden afgevinkt. 
 
 De planning van deze sprint is als volgt. <br>
-![Planning MVP een](https://user-images.githubusercontent.com/74402871/192469467-cdb62cce-65ae-4f8c-857d-44dabbc5b422.png)
+![Planning MVP een](https://user-images.githubusercontent.com/74402871/192469467-cdb62cce-65ae-4f8c-857d-44dabbc5b422.png) <br>
+
+* [Bestelling ontvangen](https://github.com/Luca1g40/Happlication/issues/27)
+* [Staff om hulp vragen](https://github.com/Luca1g40/Happlication/issues/25)
+* [Bestelling claimen](https://github.com/Luca1g40/Happlication/issues/22)
+* [Bestelling versturen(https://github.com/Luca1g40/Happlication/issues/20)
+* [Bestelling plaatsen](https://github.com/Luca1g40/Happlication/issues/16)
