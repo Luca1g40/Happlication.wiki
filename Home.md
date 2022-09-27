@@ -12,3 +12,10 @@ Met behulp van meer dan 500 professionals zorgt Info Support ervoor dat ze onder
 # De opdracht
 
 De ‘horeca zelf-service applicatie’ is een project dat voor Info Support B.V. uitgevoerd gaat worden. Het gaat hierbij om een applicatie dat ontwikkeld zal worden voor een sushi-restaurant. De applicatie dient het mogelijk te maken voor gasten om een bestelling te kunnen doen van hun tafel. De bestelling die vanaf de tafel gedaan wordt moet vervolgens bij de juiste persoon/plek aankomen. De bestellingen over dranken moet binnenkomen bij de bar en de bestellingen met betrekking tot de keuken moeten binnenkomen bij de keuken. Daarnaast moet er een management dashboard komen waarin de voorraadbeheer kan worden bijgehouden en er moet een koppeling met het betaalsysteem van het restaurant komen.  
+
+# MVP 
+
+MVP een wordt aan het einde van sprint die, begin sprint vier opgeleverd. In deze MVP is het mogelijk om via de front-end een bestelling te plaatsen die vervolgens op de juiste module (bar of keuken) zichtbaar is. Deze bestelling kan dan geclaimed worden door personeel uit de keuken en volledig worden afgevinkt. 
+
+De planning van deze sprint is als volgt.
+![Planning MVP een](https://user-images.githubusercontent.com/74402871/192469467-cdb62cce-65ae-4f8c-857d-44dabbc5b422.png)
